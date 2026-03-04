@@ -1,0 +1,72 @@
+body{
+    background-image: linear-gradient(to right , rgba(0, 0, 0, 0.945) 50%, #00aaff 50% ); /*Esse comando divide a tela de forma sólida em duas cores*/
+    color: aliceblue;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+h1{
+    text-align: left;
+    margin-top: 150px;
+
+}
+h2{
+    text-align: left;
+    margin-top: 500px;
+
+}
+.caixa-transparente{
+    text-align: left;
+    /*Definição a cor de fundo (red, green, blue, alpha)*/
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    border-radius: 20px;
+    font-size: 18px;   
+
+}
+
+/* 1. Remove as bolinhas e alinha os itens principais lado a lado */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    justify-content: flex-end;
+    display: flex;
+}
+
+/* 2. Espaçamento dos links */
+nav ul li a {
+    
+    display: block;
+    padding: 15px 20px;
+    color: white;
+    text-decoration: none;
+    font-family: sans-serif;
+}
+
+/* 3. Ajuste para o Dropdown não quebrar a linha */
+.dropdown {
+    position: relative; /* Necessário para o subpainel não empurrar os outros itens */
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute; /* Faz o menu flutuar abaixo, sem empurrar o "Sobre mim" */
+    top: 100%;
+    left: 0;
+    background-color: #0088cc;
+    z-index: 1;
+    min-width: 150px;
+}
+
+/* 4. Garante que os subitens fiquem um embaixo do outro (vertical) */
+.dropdown-content li {
+    display: block;
+    width: 100%;
+}
+
+/* 5. Faz aparecer ao passar o mouse */
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
